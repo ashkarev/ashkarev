@@ -12,9 +12,12 @@ Full Stack Developer from Kerala, India. I build and deploy multi-tenant SaaS ap
 
 ## Tech I use
 
-**Frontend:** React.js, Next.js, JavaScript (ES6+), Tailwind CSS, Redux Toolkit
-**Backend:** Node.js, Express.js, REST APIs, JWT, RBAC
-**Databases:** PostgreSQL, MongoDB
+**Frontend:** React.js, Next.js, JavaScript (ES6+), Tailwind CSS, Redux Toolkit,
+
+**Backend:** Node.js, Express.js, REST APIs, JWT, RBAC,
+
+**Databases:** PostgreSQL, MongoDB,
+
 **DevOps:** Git, GitHub Actions, Oracle Cloud, Vercel, Render
 
 ## Contact
